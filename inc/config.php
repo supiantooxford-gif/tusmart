@@ -15,7 +15,12 @@ date_default_timezone_set('Asia/Makassar'); // WITA (Gorontalo)
 
 define('APP_NAME', 'TUSmart');
 define('APP_SUB', 'Tata Usaha Smart');
-define('APP_VERSION', '1.9.0');
+// 1.9.1 = KETERANGAN BARU pada kepala kartu "Daftar Notulen Rapat" (permintaan pemilik: guru MA.
+//   Sirojuth Tholibiin Mootilango menandatangani daftar hadir rapat dari akun **e-GURU** mereka —
+//   menu "Tanda Tangan Rapat" e-GURU membaca basis data TUSmart ini langsung, jadi tanda tangan guru
+//   otomatis tampil pada lembar Daftar Hadir & penghitung "X ttd" di sini). Tanpa perubahan skema
+//   (tetap v8); yang berubah hanya satu kalimat keterangan agar alurnya jelas bagi Kepala TU.
+define('APP_VERSION', '1.9.1');
 define('APP_AUTHOR', 'Supianto');
 define('APP_AUTHOR_JABATAN', 'Pengembang Aplikasi');
 

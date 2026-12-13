@@ -94,7 +94,9 @@ page_top('Notulen Rapat', 'Administrasi rapat · berita acara, daftar hadir, isi
   <div class="card-kepala">
     <div>
       <h2>Daftar Notulen Rapat</h2>
-      <p class="card-ket">Berita acara rapat beserta daftar hadir guru dan foto bukti kegiatan, siap dilihat dan dicetak.</p>
+      <p class="card-ket">Berita acara rapat beserta daftar hadir guru dan foto bukti kegiatan, siap dilihat dan dicetak.
+        Guru yang tercatat hadir dapat <b>menandatangani sendiri dari akun e-GURU</b> masing-masing
+        (menu <b>Tanda Tangan Rapat</b>) — tanda tangannya otomatis masuk ke lembar Daftar Hadir di sini.</p>
     </div>
     <div class="card-aksi">
       <a class="btn" href="notulen_form.php"><?= ikon('tambah') ?> Buat Notulen</a>
